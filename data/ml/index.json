@@ -132,7 +132,7 @@
  {
   "id": "MLA2248620579",
   "code": "CM-0075",
-  "pausada": false,
+  "pausada": true,
   "cuenta": "hermano",
   "portada": 3
  },
@@ -227,6 +227,16 @@
  {
   "id": "MLA4236394570",
   "code": "CM-0146",
+  "pausada": false
+ },
+ {
+  "id": "MLA4258404746",
+  "code": "CM-0147",
+  "pausada": false
+ },
+ {
+  "id": "MLA2336665243",
+  "code": "CM-0148",
   "pausada": false
  }
 ]
