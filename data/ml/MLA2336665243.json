@@ -1,0 +1,48 @@
+{
+ "id": "MLA2336665243",
+ "t": "Jeep Compass 2.4 Limited",
+ "cur": "US$",
+ "p": 19000,
+ "perm": 21000,
+ "a": {
+  "Marca": "Jeep",
+  "Modelo": "Compass",
+  "Año": "2018",
+  "Versión": "2.4 Limited",
+  "Color": "Blanco",
+  "Kilómetros": "136.000 km",
+  "Tipo de combustible": "Nafta",
+  "Puertas": "5",
+  "Transmisión": "Automática",
+  "Motor": "2.4",
+  "Tipo de carrocería": "SUV",
+  "Potencia": "174 hp",
+  "Control de tracción": "4x2"
+ },
+ "dir": "Asistida",
+ "eq": [
+  "Frenos ABS",
+  "Airbag para conductor y pasajero",
+  "Tracción ASR",
+  "Único dueño"
+ ],
+ "pics": [
+  "853895-MLA122800529409_112026",
+  "675028-MLA122799966303_112026",
+  "867429-MLA121005627544_112026",
+  "607040-MLA121005391084_112026",
+  "685113-MLA121005065264_112026",
+  "735854-MLA122800738143_112026",
+  "730399-MLA121004887762_112026",
+  "646289-MLA122800738145_112026",
+  "661348-MLA121005065456_112026",
+  "959722-MLA122800351903_112026",
+  "962696-MLA122800945095_112026",
+  "891313-MLA121005391306_112026",
+  "952731-MLA122800529623_112026",
+  "951529-MLA122799936807_112026",
+  "645871-MLA121004738646_112026"
+ ],
+ "intro": "Año 2018, 136.000 km. Interior de cuero, llantas de aleación y muy buen estado general. SUV cómoda y segura para la familia, con 4x4 para salir a la ruta tranquilo.\n\nPrecio de contado: US$ 19.000\nCon permuta: US$ 21.000\n\nTomamos tu usado en parte de pago.\nFinanciación bancaria solo con DNI.\nGestoría propia: te lo entregamos listo para transferir.\n\nCoordiná tu visita por mensaje. Atendemos de lunes a viernes de 9 a 18 h y sábados de 9 a 14 h.",
+ "code": "CM-0148"
+}
