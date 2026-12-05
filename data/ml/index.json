@@ -48,7 +48,8 @@
  {
   "id": "MLA4099577252",
   "code": "CM-0070",
-  "pausada": false
+  "pausada": true,
+  "ignorar": true
  },
  {
   "id": "MLA2279385335",
