@@ -1,0 +1,48 @@
+{
+ "id": "MLA2400513353",
+ "t": "Citroën C3 Aircross 1.6 16V Exclusive",
+ "cur": "$",
+ "p": 10500000,
+ "perm": 12000000,
+ "a": {
+  "Marca": "Citroën",
+  "Modelo": "C3 Aircross",
+  "Año": "2013",
+  "Versión": "1.6 16V Exclusive",
+  "Color": "Negro",
+  "Kilómetros": "73.308 km",
+  "Tipo de combustible": "Nafta",
+  "Puertas": "5",
+  "Transmisión": "Manual",
+  "Motor": "1.6",
+  "Tipo de carrocería": "Hatchback",
+  "Potencia": "110 hp",
+  "Control de tracción": "Delantera"
+ },
+ "dir": null,
+ "eq": [
+  "Tapizado de cuero",
+  "Climatizador",
+  "Llantas de aleación",
+  "Soporte para rueda de auxilio"
+ ],
+ "pics": [
+  "682874-MLA124024639355_122026",
+  "886066-MLA124025133605_122026",
+  "704390-MLA122172856048_122026",
+  "763513-MLA124024609895_122026",
+  "999507-MLA122172396526_122026",
+  "939351-MLA122172856172_122026",
+  "769930-MLA124025221681_122026",
+  "634869-MLA124025074777_122026",
+  "649368-MLA122172367318_122026",
+  "892918-MLA122172856256_122026",
+  "930385-MLA124024637393_122026",
+  "900644-MLA124024610103_122026",
+  "790703-MLA122172653736_122026",
+  "600594-MLA124025074877_122026",
+  "859950-MLA122172367418_122026"
+ ],
+ "intro": "Si buscás un auto compacto, alto y con estética aventurera, este C3 Aircross Exclusive es una muy buena opción. Tiene buen despeje del suelo y posición de manejo elevada, así que es cómodo en la ciudad y está preparado para salir a la ruta. Es la versión Exclusive, la más equipada de la línea.\n\nEs un 2013 con 73.308 km, de color negro, con llantas de aleación y la rueda de auxilio en el portón trasero. Por dentro tiene butacas de cuero, climatizador y caja manual.",
+ "code": "CM-0154"
+}
