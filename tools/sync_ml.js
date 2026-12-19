@@ -71,7 +71,7 @@
     }
     archivos.push({ruta: `data/ml/${id}.json`, nuevo: !prev, contenido: fmt(r)});
   }
-  for (const ent of idx) if (!ids.includes(ent.id) && !ent.pausada && !ent.ignorar) {
+  for (const ent of idx) if (!ids.includes(ent.id) && !ent.pausada && !ent.ignorar && !ent.reservado) {
     ent.pausada = true; resumen.push(`PAUSADO/VENDIDO ${ent.code} (${ent.id}) → sale del catálogo`);
   }
   const idxNuevo = fmt(idx), idxViejo = fmt(await raw('index.json'));
