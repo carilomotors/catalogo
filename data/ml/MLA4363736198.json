@@ -1,0 +1,49 @@
+{
+ "id": "MLA4363736198",
+ "t": "Toyota Etios 1.5 Platinum At",
+ "cur": "US$",
+ "p": 14800,
+ "perm": 16000,
+ "a": {
+  "Marca": "Toyota",
+  "Modelo": "Etios",
+  "Año": "2018",
+  "Versión": "1.5 Platinum At",
+  "Color": "Negro",
+  "Kilómetros": "49.800 km",
+  "Tipo de combustible": "Nafta",
+  "Puertas": "5",
+  "Transmisión": "Automática",
+  "Motor": "1.5",
+  "Tipo de carrocería": "Hatchback",
+  "Potencia": "103 hp",
+  "Control de tracción": "Delantera"
+ },
+ "dir": null,
+ "eq": [
+  "Tapizado de cuero",
+  "Volante multifunción",
+  "Llantas de aleación",
+  "Frenos ABS",
+  "Control de estabilidad"
+ ],
+ "pics": [
+  "831886-MLA124303523601_122026",
+  "755394-MLA124304914047_122026",
+  "853646-MLA124303820769_122026",
+  "908164-MLA122436536678_122026",
+  "935351-MLA124305240435_122026",
+  "778055-MLA122436536786_122026",
+  "851696-MLA122436092320_122026",
+  "619585-MLA122436536804_122026",
+  "952109-MLA124303818801_122026",
+  "986795-MLA122436359850_122026",
+  "988543-MLA122436151366_122026",
+  "638887-MLA122436536818_122026",
+  "761698-MLA122436151364_122026",
+  "947658-MLA122436092330_122026",
+  "607119-MLA122436092340_122026"
+ ],
+ "intro": "Si buscás un auto chico, cómodo y económico para el día a día, este Etios Platinum es una muy buena opción. Tiene la confiabilidad y el bajo costo de mantenimiento de Toyota, y es la versión Platinum, la más equipada de la línea.\n\nEs un 2018 con 49.800 km y único dueño, de color negro, con llantas de aleación. Por dentro tiene butacas de cuero, volante multifunción y caja automática.",
+ "code": "CM-0155"
+}
