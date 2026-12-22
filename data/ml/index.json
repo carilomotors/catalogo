@@ -9,7 +9,8 @@
   "id": "MLA2279381471",
   "code": "CM-0116",
   "pausada": false,
-  "portada": 2
+  "portada": 2,
+  "reservado": true
  },
  {
   "id": "MLA2295549363",
