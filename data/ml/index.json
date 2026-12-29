@@ -283,8 +283,8 @@
  {
   "id": "MLA4363736198",
   "code": "CM-0155",
-  "pausada": false,
-  "reservado": true
+  "pausada": true
+
  },
  {
   "id": "MLA2449494185",
