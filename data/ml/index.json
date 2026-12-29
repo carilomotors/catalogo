@@ -162,7 +162,7 @@
  {
   "id": "MLA2248646455",
   "code": "CM-0093",
-  "pausada": false,
+  "pausada": true,
   "cuenta": "hermano",
   "portada": 3
  },
