@@ -163,7 +163,8 @@
   "code": "CM-0093",
   "pausada": true,
   "cuenta": "hermano",
-  "portada": 3
+  "portada": 3,
+  "ignorar": "la retiro el dueno, 29/12/2026 - no mostrar"
  },
  {
   "id": "MLA2248607907",
