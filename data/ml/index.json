@@ -129,7 +129,7 @@
   "id": "MLA2391930493",
   "code": "CM-0087",
   "pausada": false,
-  "portada": 0
+  "portada": 3
  },
  {
   "id": "MLA2248620579",
@@ -224,47 +224,56 @@
  {
   "id": "MLA4223928756",
   "code": "CM-0145",
-  "pausada": false
+  "pausada": false,
+  "portada": 3
  },
  {
   "id": "MLA4236394570",
   "code": "CM-0146",
-  "pausada": false
+  "pausada": false,
+  "portada": 2
  },
  {
   "id": "MLA4258404746",
   "code": "CM-0147",
-  "pausada": false
+  "pausada": false,
+  "portada": 2
  },
  {
   "id": "MLA2336665243",
   "code": "CM-0148",
-  "pausada": false
+  "pausada": false,
+  "portada": 11
  },
  {
   "id": "MLA2372335151",
   "code": "CM-0149",
-  "pausada": false
+  "pausada": false,
+  "portada": 3
  },
  {
   "id": "MLA2372335981",
   "code": "CM-0150",
-  "pausada": false
+  "pausada": false,
+  "portada": 3
  },
  {
   "id": "MLA2372310929",
   "code": "CM-0151",
-  "pausada": false
+  "pausada": false,
+  "portada": 3
  },
  {
   "id": "MLA2372348299",
   "code": "CM-0152",
-  "pausada": false
+  "pausada": false,
+  "portada": 2
  },
  {
   "id": "MLA2400499353",
   "code": "CM-0153",
-  "pausada": false
+  "pausada": false,
+  "portada": 8
  },
  {
   "id": "MLA2400513353",
@@ -281,6 +290,6 @@
   "id": "MLA2449494185",
   "code": "CM-0156",
   "pausada": false,
-  "portada": 3
+  "portada": 4
  }
 ]
