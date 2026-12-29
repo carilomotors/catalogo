@@ -8,9 +8,8 @@
  {
   "id": "MLA2279381471",
   "code": "CM-0116",
-  "pausada": false,
-  "portada": 2,
-  "reservado": true
+  "pausada": true,
+  "portada": 2
  },
  {
   "id": "MLA2295549363",
@@ -176,8 +175,9 @@
  {
   "id": "MLA2248647619",
   "code": "CM-0082",
-  "pausada": false,
-  "cuenta": "hermano"
+  "pausada": true,
+  "cuenta": "hermano",
+  "ignorar": "el dueno no lo vende, 29/12/2026 - no mostrar"
  },
  {
   "id": "MLA4184358578",
