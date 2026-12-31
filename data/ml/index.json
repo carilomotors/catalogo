@@ -36,10 +36,8 @@
  {
   "id": "MLA2229913687",
   "code": "CM-0137",
-  "pausada": false,
-  "portada": 3,
-  "reservado": true,
-  "cartel": "SEÑADO"
+  "pausada": true,
+  "portada": 3
  },
  {
   "id": "MLA4099349402",
